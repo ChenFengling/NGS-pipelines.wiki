@@ -1,4 +1,3 @@
-Welcome to the small-skills wiki!
 #1.deal with low mapping rate sequencing data
 This low mapping rate may be related with pollution or adapter.
 
