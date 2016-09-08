@@ -50,6 +50,7 @@ R package **ChIPQC**  use BAM file(generated from bowtie2) and peaks as input to
         bedGraphToBigWig sample_treat_pileup_sort.bdg /home/fchen/0.reference/mouse/mm10.chrom.sizes.txt sample.bw
         #a2.see it on UCSC --peak
         cut -f1-3 sample_peaks.narrowPeak>tmp
+        sort -k1,1 -k2,2n tmp.sort
         bedToBigBed tmp /home/fchen/0.reference/mouse/mm10.chrom.sizes.txt sample.bb
         #b.see strand on igv  
         ${samtools} sort  sample.bam -o sample_sort.bam
