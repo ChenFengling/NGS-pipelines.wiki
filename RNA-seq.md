@@ -1,5 +1,6 @@
 
 This is a typical RNA-seq pipeline.
+data should be prepared: 1.gene annotation data--hg19.gtf 2.bowtie2 index
 ##1.Read quality control
 apply **fastqc** tool 
 
@@ -52,4 +53,3 @@ apply **DEseq** or **edgeR** tool
 	fit <- glmQLFit(y,design)
 	qlf <- glmQLFTest(fit,coef=2)
 	topTags(qlf)
-
