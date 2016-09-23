@@ -9,6 +9,7 @@ This pipeline use mm10 mouse genome and bowtie2 to do the mapping
 ## 1.Reads quality control (refer to **small skills**)
 
 If it is a sra file,use the following command to  transform them to fastq file
+
         fastq-dump -O /home/fchen/prdm9/science  SRR1528849.sra 
 
 **tool**:fastqc->cutadapt
