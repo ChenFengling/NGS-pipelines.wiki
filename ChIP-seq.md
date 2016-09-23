@@ -7,6 +7,10 @@ General Chip-seq pipeline
 
 This pipeline use mm10 mouse genome and bowtie2 to do the mapping
 ## 1.Reads quality control (refer to **small skills**)
+
+If it is a sra file,use the following command to  transform them to fastq file
+        fastq-dump -O /home/fchen/prdm9/science  SRR1528849.sra 
+
 **tool**:fastqc->cutadapt
 
         fastqc seqfile
@@ -76,4 +80,3 @@ R package **ChIPQC**  use BAM file(generated from bowtie2) and peaks as input to
 **tool**:[MEME Suite](http://meme-suite.org/)
 
 For narrow peaks, you can easily get suitable ranges of sequences with the summits of peaks.And for broad peaks, it will be complicated to get a suitable ranges of sequences.You have to determine ranges with subpeak, TSS, and so on. It depends on your purpose. You can use ChIPPeakAnno package to get sequences around peaks.
-
