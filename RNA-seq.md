@@ -2,7 +2,7 @@
 This is a typical RNA-seq pipeline.
 data should be prepared: 1.gene annotation data--hg19.gtf 2.bowtie2 index
 
-##1.Read quality control
+#1.Read quality control
 apply **fastqc** tool 
 
         fastqc -o fastqc 0_1.fq
