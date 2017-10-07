@@ -22,7 +22,7 @@ refer to [tophat protocal](http://www.nature.com/nprot/journal/v7/n3/full/nprot.
 
         tophat  -p 24  -G HG19/hg19.gtf -o output/1_thout HG19/Bowtie2Index/hg19 cut/0_1.fq cut/0_2.fq
 
-##4.Get gene expression (counts or FPKM)
+## 4.Get gene expression (counts or FPKM)
 use **cufflinks** to get FPKM 
 
         cufflinks -p 24 -o output/0_clout  output/0_thout/accepted_hits.bam
@@ -31,7 +31,7 @@ use **HTSeq** to get counts
 
         python -m HTSeq.scripts.count -s no  output/acndsort0.sam HG19/hg19.gtf  counttable0
 
-##5.DEG calling
+## 5.DEG calling
 apply **DEseq** or **edgeR** tool
 
 	library(DESeq)
