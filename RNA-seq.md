@@ -2,21 +2,21 @@
 This is a typical RNA-seq pipeline.
 data should be prepared: 1.gene annotation data--hg19.gtf 2.bowtie2 index
 
-#1.Read quality control
+## 1.Read quality control
 apply **fastqc** tool 
 
         fastqc -o fastqc 0_1.fq
 
 You will get html files, refer to [fastqc document](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/) to see how to what these results mean and how to deal with them.
 
-##2.Trim the leading bases
+## 2.Trim the leading bases
 apply **[trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)** tool 
 
         java -jar  ~/.local/bin/trimmomatic-0.35.jar PE -phred33 ${sample[${i}]}_R1.fq.gz ${sample[${i}]}_R2.fq.gz   ${sample[${i}]}_1P.fq.gz ${sample[${i}]}_1U.fq.gz ${sample[${i}]}_2P.fq.gz ${sample[${i}]}_2U.fq.gz LEADING:15
 
 This tool can deal  with both PE and SE reads 
 
-##3.Mapping reads 
+## 3.Mapping reads 
 apply **tophat** tool
 refer to [tophat protocal](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html) to see detailed information
 
