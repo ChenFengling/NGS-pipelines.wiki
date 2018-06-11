@@ -84,7 +84,7 @@ For narrow peaks, you can easily get suitable ranges of sequences with the summi
 
 
 # other tips  
-## 1.different peaks     
+## 1. different peaks     
 We used MACS2 to identify three types of regions of enrichment: (i) narrow peaks of contiguous enrichment (narrowPeaks) that pass a Poisson p-value threshold of 0.01; (ii) broader regions of enrichment (broadPeaks) that pass a Poisson p-value threshold of 0.1 (using MACS2’s broad peak mode); (iii) gapped/chained regions of enrichment (gappedPeaks) defined as broadPeaks that contain atleast one strong narrowPeak.  
 
 In order to obtain reliable regions of enrichment, we restricted to enriched regions identified using pooled data that were also independently identified in both pseudoreplicates. The coverage and conservation analysis only used histone modification datasets from the Broad Institute Production group.  We used the gappedPeak representation for the histone marks with relatively compact enrichment patterns. These include H3K4me3, H3K4me2, H3K4me1, H3K9ac, H3K27ac and H2A.Z.
