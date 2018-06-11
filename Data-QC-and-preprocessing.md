@@ -1,4 +1,4 @@
-#1.deal with low mapping rate sequencing data
+#1. deal with low mapping rate sequencing data
 This low mapping rate may be related with pollution or adapter.
 
 step1. do fastqc to see is there any over represented sequence. Use **cutadapt** to modify and filter the reads 
