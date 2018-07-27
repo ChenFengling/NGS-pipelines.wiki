@@ -93,3 +93,4 @@ For the diffused histone marks, H3K36me3, H3K79me2, H3K27me3, H3K9me3 and H3K9me
 
 [the principle of ENCODE peak calling](https://sites.google.com/site/anshulkundaje/projects/encodehistonemods)   
 [PNAS paper](https://authors.library.caltech.edu/45939/7/pnas.201318948SI.pdf)   
+[a detailed pipe from cli](http://ginolhac.github.io/chip-seq/cli/)
